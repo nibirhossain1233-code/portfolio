@@ -10,6 +10,7 @@ import { adminMenu } from "@/data/adminData";
 import HeroManagement from "@/components/admin/HeroManagement";
 import AboutManagement from "@/components/admin/AboutManagement";
 import ServicesManagement from "@/components/admin/ServicesManagement";
+import SkillsManagement from "@/components/admin/SkillsManagement";
 
 export default function AdminPage() {
   const [activeSection, setActiveSection] = useState("overview");
@@ -20,7 +21,7 @@ export default function AdminPage() {
   );
 
   return (
-    <div className="min-h-screen bg-[#121212] text-white">
+    <div className="min-h-screen bg-background text-white">
       <AdminSidebar
         activeSection={activeSection}
         setActiveSection={setActiveSection}
@@ -35,6 +36,7 @@ export default function AdminPage() {
           {activeSection === "hero" && <HeroManagement />}
           {activeSection === "about" && <AboutManagement />}
           {activeSection === "services" && <ServicesManagement />}
+          {activeSection === "skills" && <SkillsManagement />}
 
         </main>
       </div>
