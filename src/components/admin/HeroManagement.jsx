@@ -70,7 +70,7 @@ const HeroManagement = () => {
 
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* Basic Information */}
-        <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 md:p-7">
+        <div className="rounded-2xl border border-white/10 bg-white/3 p-5 md:p-7">
           <div className="mb-6 flex items-center gap-3">
             <div className="rounded-xl bg-primary/10 p-3 text-primary">
               <MdPerson size={22} />
@@ -140,7 +140,7 @@ const HeroManagement = () => {
         </div>
 
         {/* Image & CV */}
-        <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 md:p-7">
+        <div className="rounded-2xl border border-white/10 bg-white/3 p-5 md:p-7">
           <div className="mb-6 flex items-center gap-3">
             <div className="rounded-xl bg-primary/10 p-3 text-primary">
               <MdImage size={22} />
@@ -233,7 +233,7 @@ const HeroManagement = () => {
         </div>
 
         {/* Social Links */}
-        <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 md:p-7">
+        <div className="rounded-2xl border border-white/10 bg-white/3 p-5 md:p-7">
           <div className="mb-6 flex items-center gap-3">
             <div className="rounded-xl bg-primary/10 p-3 text-primary">
               <MdLink size={22} />
