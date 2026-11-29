@@ -8,6 +8,7 @@ import DashboardOverview from "@/components/admin/DashboardOverview";
 
 import { adminMenu } from "@/data/adminData";
 import HeroManagement from "@/components/admin/HeroManagement";
+import AboutManagement from "@/components/admin/AboutManagement";
 
 export default function AdminPage() {
   const [activeSection, setActiveSection] = useState("overview");
@@ -31,6 +32,7 @@ export default function AdminPage() {
         <main className="p-5 md:p-8">
           {activeSection === "overview" && <DashboardOverview />}
           {activeSection === "hero" && <HeroManagement />}
+          {activeSection === "about" && <AboutManagement />}
 
         </main>
       </div>
